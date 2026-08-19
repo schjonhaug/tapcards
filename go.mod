@@ -1,6 +1,6 @@
 module github.com/schjonhaug/tapcards
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/btcsuite/btcd v0.23.4
@@ -15,6 +15,6 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/skythen/apdu v0.2.0
 	github.com/x448/float16 v0.8.4 // indirect
-	golang.org/x/crypto v0.14.0 // indirect
-	golang.org/x/sys v0.15.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 )
