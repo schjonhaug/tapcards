@@ -12,8 +12,7 @@ require (
 
 require (
 	github.com/btcsuite/btcd/chaincfg/chainhash v1.0.1 // indirect
-	github.com/pkg/errors v0.9.1 // indirect
-	github.com/skythen/apdu v0.2.0
+	github.com/skythen/apdu v0.3.0
 	github.com/x448/float16 v0.8.4 // indirect
 	golang.org/x/crypto v0.14.0 // indirect
 	golang.org/x/sys v0.15.0 // indirect
